@@ -1,0 +1,16 @@
+[platform]
+name = "YouTube"
+url = "https://www.youtube.com/@{username}"
+method = "GET"
+rate_limit = 5
+
+[platform.headers]
+Accept = "text/html,application/xhtml+xml"
+Accept-Language = "en-US,en;q=0.9"
+
+[check]
+type = "all"
+checks = [
+  { type = "status_code", expect = 200 },
+  { type = "regex", pattern = "This channel doesn't exist", negate = true }
+]

@@ -1,0 +1,16 @@
+[platform]
+name = "TikTok"
+url = "https://www.tiktok.com/api/users/detail/?uniqueId={username}"
+method = "GET"
+rate_limit = 5
+
+[platform.headers]
+accept = "application/json"
+referer = "https://www.tiktok.com/"
+
+[check]
+type = "all"
+checks = [
+  { type = "status_code", expect = 200 },
+  { type = "regex", pattern = "\"userInfo\"", negate = false }
+]

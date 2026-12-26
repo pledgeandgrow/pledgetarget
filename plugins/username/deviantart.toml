@@ -1,0 +1,9 @@
+[platform]
+name = "DeviantArt"
+url = "https://www.deviantart.com/{username}"
+method = "GET"
+rate_limit = 5
+
+[check]
+type = "status_code"
+expect = 200

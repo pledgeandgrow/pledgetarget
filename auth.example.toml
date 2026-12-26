@@ -1,0 +1,31 @@
+# PledgeTarget Auth Configuration File
+# 
+# This file lets you inject auth headers (cookies, tokens) per platform.
+# Usage: pledgetarget --username target --auth-file auth.toml
+#
+# To get cookies: open the platform in your browser, log in, then use
+# browser DevTools > Network > click any request > copy the Cookie header value.
+#
+# Format:
+# [PlatformName]
+# Header-Name = "header-value"
+#
+# Examples:
+
+# [LinkedIn]
+# cookie = "li_at=YOUR_SESSION_COOKIE; bcookie=..."
+# x-li-identity = "your-identity"
+
+# [Facebook]
+# cookie = "c_user=YOUR_USER_ID; xs=YOUR_SESSION_TOKEN; ..."
+# x-fb-lsd = "your-lsd-token"
+
+# [Instagram]
+# cookie = "sessionid=YOUR_SESSION_ID; csrftoken=YOUR_CSRF; ..."
+
+# [X]
+# cookie = "auth_token=YOUR_TOKEN; ct0=YOUR_CT0; ..."
+# authorization = "Bearer YOUR_BEARER_TOKEN"
+
+# [Discord]
+# authorization = "YOUR_BOT_OR_USER_TOKEN"

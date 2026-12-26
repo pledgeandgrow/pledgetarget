@@ -1,0 +1,9 @@
+[platform]
+name = "DockerHub"
+url = "https://hub.docker.com/u/{username}"
+method = "GET"
+rate_limit = 10
+
+[check]
+type = "status_code"
+expect = 200

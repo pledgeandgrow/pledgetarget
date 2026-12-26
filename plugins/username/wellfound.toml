@@ -1,0 +1,9 @@
+[platform]
+name = "Wellfound"
+url = "https://wellfound.com/u/{username}"
+method = "GET"
+rate_limit = 5
+
+[check]
+type = "status_code"
+expect = 200

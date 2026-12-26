@@ -1,0 +1,13 @@
+[platform]
+name = "GitLab"
+url = "https://gitlab.com/{username}"
+method = "GET"
+rate_limit = 5
+
+[check]
+type = "status_code"
+expect = 200
+
+[scrape]
+name_selector = "h1.cover-title"
+bio_selector = "div.cover-desc span"

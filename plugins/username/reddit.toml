@@ -1,0 +1,13 @@
+[platform]
+name = "Reddit"
+url = "https://www.reddit.com/user/{username}"
+method = "GET"
+rate_limit = 5
+
+[platform.headers]
+User-Agent = "PledgeTarget/0.1.0 (OSINT Research Tool)"
+
+[check]
+type = "regex"
+pattern = "nobody on Reddit goes by that name"
+negate = true

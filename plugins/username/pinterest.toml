@@ -1,0 +1,15 @@
+[platform]
+name = "Pinterest"
+url = "https://www.pinterest.com/{username}/"
+method = "GET"
+rate_limit = 5
+
+[check]
+type = "all"
+checks = [
+  { type = "status_code", expect = 200 },
+  { type = "any", checks = [
+    { type = "regex", pattern = "og:title.*content=.*Pinterest", negate = false },
+    { type = "regex", pattern = "user_created_boards", negate = false }
+  ] }
+]

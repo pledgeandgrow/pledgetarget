@@ -1,0 +1,16 @@
+[platform]
+name = "Instagram"
+url = "https://i.instagram.com/api/v1/users/web_profile_info/?username={username}"
+method = "GET"
+rate_limit = 5
+requires_auth = false
+
+[platform.headers]
+x-ig-app-id = "936619743392459"
+
+[check]
+type = "all"
+checks = [
+  { type = "status_code", expect = 200 },
+  { type = "regex", pattern = "\"user\"", negate = false }
+]

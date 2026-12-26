@@ -1,0 +1,9 @@
+[platform]
+name = "Spotify"
+url = "https://open.spotify.com/user/{username}"
+method = "GET"
+rate_limit = 5
+
+[check]
+type = "status_code"
+expect = 200

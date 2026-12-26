@@ -1,0 +1,9 @@
+[platform]
+name = "Gravatar"
+url = "https://en.gravatar.com/{username}.json"
+method = "GET"
+rate_limit = 10
+
+[check]
+type = "status_code"
+expect = 200

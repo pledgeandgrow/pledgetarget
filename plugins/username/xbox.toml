@@ -1,0 +1,9 @@
+[platform]
+name = "Xbox"
+url = "https://account.xbox.com/profile?gamertag={username}"
+method = "GET"
+rate_limit = 3
+
+[check]
+type = "status_code"
+expect = 200

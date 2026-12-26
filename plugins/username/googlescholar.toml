@@ -1,0 +1,12 @@
+[platform]
+name = "Google Scholar"
+url = "https://scholar.google.com/citations?user={username}"
+method = "GET"
+rate_limit = 2
+
+[check]
+type = "all"
+checks = [
+  { type = "status_code", expect = 200 },
+  { type = "regex", pattern = "The user does not exist", negate = true }
+]

@@ -1,0 +1,12 @@
+[platform]
+name = "PlayStation"
+url = "https://psnprofiles.com/{username}"
+method = "GET"
+rate_limit = 3
+
+[check]
+type = "all"
+checks = [
+  { type = "status_code", expect = 200 },
+  { type = "regex", pattern = "The psnprofiles profile could not be found", negate = true }
+]

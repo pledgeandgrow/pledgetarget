@@ -1,0 +1,12 @@
+[platform]
+name = "Twitch"
+url = "https://www.twitch.tv/{username}"
+method = "GET"
+rate_limit = 5
+
+[check]
+type = "all"
+checks = [
+  { type = "status_code", expect = 200 },
+  { type = "regex", pattern = "og:title' content='Twitch'", negate = true }
+]

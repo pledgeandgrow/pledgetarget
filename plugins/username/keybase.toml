@@ -1,0 +1,9 @@
+[platform]
+name = "Keybase"
+url = "https://keybase.io/{username}"
+method = "GET"
+rate_limit = 5
+
+[check]
+type = "status_code"
+expect = 200

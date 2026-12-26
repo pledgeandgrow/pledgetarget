@@ -1,0 +1,9 @@
+[platform]
+name = "Epic Games"
+url = "https://store-site-account-settings.epicgames.com/{username}"
+method = "GET"
+rate_limit = 3
+
+[check]
+type = "status_code"
+expect = 200

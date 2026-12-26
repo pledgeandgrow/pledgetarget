@@ -1,0 +1,9 @@
+[platform]
+name = "AboutMe"
+url = "https://about.me/{username}"
+method = "GET"
+rate_limit = 10
+
+[check]
+type = "status_code"
+expect = 200

@@ -1,0 +1,9 @@
+[platform]
+name = "PyPI"
+url = "https://pypi.org/user/{username}/"
+method = "GET"
+rate_limit = 10
+
+[check]
+type = "status_code"
+expect = 200

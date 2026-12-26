@@ -1,0 +1,9 @@
+[platform]
+name = "Bitbucket"
+url = "https://bitbucket.org/{username}"
+method = "GET"
+rate_limit = 10
+
+[check]
+type = "status_code"
+expect = 200

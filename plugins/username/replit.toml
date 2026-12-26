@@ -1,0 +1,12 @@
+[platform]
+name = "Replit"
+url = "https://replit.com/@{username}"
+method = "GET"
+rate_limit = 5
+
+[check]
+type = "all"
+checks = [
+  { type = "status_code", expect = 200 },
+  { type = "regex", pattern = "Sign Up - Replit", negate = true }
+]

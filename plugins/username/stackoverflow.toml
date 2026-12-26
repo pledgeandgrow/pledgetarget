@@ -1,0 +1,12 @@
+[platform]
+name = "StackOverflow"
+url = "https://api.stackexchange.com/2.3/users?inname={username}&order=desc&sort=reputation&site=stackoverflow"
+method = "GET"
+rate_limit = 5
+
+[check]
+type = "all"
+checks = [
+  { type = "status_code", expect = 200 },
+  { type = "regex", pattern = "\"items\":\\[\\{", negate = false }
+]

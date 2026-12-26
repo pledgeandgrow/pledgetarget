@@ -1,0 +1,15 @@
+[platform]
+name = "Last.fm"
+url = "https://www.last.fm/user/{username}"
+method = "GET"
+rate_limit = 5
+
+[check]
+type = "all"
+checks = [
+  { type = "any", checks = [
+    { type = "status_code", expect = 200 },
+    { type = "status_code", expect = 404 }
+  ] },
+  { type = "regex", pattern = "Whoops, sorry that doesn't seem to exist", negate = true }
+]

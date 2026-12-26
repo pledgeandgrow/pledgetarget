@@ -1,0 +1,23 @@
+[platform]
+name = "Facebook"
+url = "https://www.facebook.com/{username}"
+method = "GET"
+rate_limit = 2
+requires_auth = true
+
+[platform.headers]
+accept = "text/html,application/xhtml+xml"
+accept-language = "en-US,en;q=0.9"
+sec-fetch-mode = "navigate"
+sec-fetch-site = "none"
+upgrade-insecure-requests = "1"
+
+[check]
+type = "all"
+checks = [
+  { type = "status_code", expect = 200 },
+  { type = "regex", pattern = "login_form", negate = true },
+  { type = "regex", pattern = "loginbutton", negate = true },
+  { type = "regex", pattern = "Page Not Found|This page isn't available|Sorry, this page isn't available", negate = true },
+  { type = "regex", pattern = "og:title.*content=.*", negate = false }
+]

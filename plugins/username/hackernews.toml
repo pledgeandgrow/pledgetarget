@@ -1,0 +1,10 @@
+[platform]
+name = "HackerNews"
+url = "https://hacker-news.firebaseio.com/v0/user/{username}.json"
+method = "GET"
+rate_limit = 10
+
+[check]
+type = "regex"
+pattern = "\\{"
+negate = false

@@ -1,0 +1,13 @@
+[platform]
+name = "Discord"
+url = "https://discord.com/users/{username}"
+method = "GET"
+rate_limit = 5
+requires_auth = true
+
+[check]
+type = "all"
+checks = [
+  { type = "status_code", expect = 200 },
+  { type = "regex", pattern = "Badges|Member Since|Account Info|User Profile", negate = false }
+]

@@ -1,0 +1,12 @@
+[platform]
+name = "Tumblr"
+url = "https://{username}.tumblr.com"
+method = "GET"
+rate_limit = 5
+
+[check]
+type = "all"
+checks = [
+  { type = "status_code", expect = 200 },
+  { type = "regex", pattern = "Whatever you were looking for doesn't currently exist at this address", negate = true }
+]

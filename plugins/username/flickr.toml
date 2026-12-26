@@ -1,0 +1,9 @@
+[platform]
+name = "Flickr"
+url = "https://www.flickr.com/people/{username}"
+method = "GET"
+rate_limit = 5
+
+[check]
+type = "status_code"
+expect = 200

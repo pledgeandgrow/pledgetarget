@@ -1,0 +1,12 @@
+[platform]
+name = "ResearchGate"
+url = "https://www.researchgate.net/profile/{username}"
+method = "GET"
+rate_limit = 3
+
+[check]
+type = "all"
+checks = [
+  { type = "status_code", expect = 200 },
+  { type = "regex", pattern = "Page not found", negate = true }
+]

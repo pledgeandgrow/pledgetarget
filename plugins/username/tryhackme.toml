@@ -1,0 +1,12 @@
+[platform]
+name = "TryHackMe"
+url = "https://tryhackme.com/p/{username}"
+method = "GET"
+rate_limit = 5
+
+[check]
+type = "all"
+checks = [
+  { type = "status_code", expect = 200 },
+  { type = "regex", pattern = "User not found", negate = true }
+]

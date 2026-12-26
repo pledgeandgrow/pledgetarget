@@ -1,0 +1,10 @@
+[platform]
+name = "X"
+url = "https://x.com/{username}"
+method = "GET"
+rate_limit = 2
+requires_auth = true
+
+[check]
+type = "status_code"
+expect = 200
